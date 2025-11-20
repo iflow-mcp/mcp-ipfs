@@ -1,5 +1,5 @@
 {
-  "name": "mcp-ipfs",
+  "name": "@iflow-mcp/mcp-ipfs",
   "version": "0.1.9",
   "type": "module",
   "description": "MCP Server for interacting with the IPFS Storacha Network",
